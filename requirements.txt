@@ -1,0 +1,10 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+optuna
+catboost
+xgboost
+lightgbm
+shap
